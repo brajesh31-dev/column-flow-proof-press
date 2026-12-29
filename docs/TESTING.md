@@ -1,0 +1,3 @@
+# Verification
+
+Model fixture covers 1,809 mock width/count/gap configurations with independent width/pitch arithmetic and explicit occupancy; zero/outside/sparse cases and invalid bounds. Pinned browser test with existing Chrome measures real computed CSS column count, gap, fill and break-inside plus every positive section fragment rectangle. Compare actual column geometry against independent nearest start enumeration and receipts. Test draft/Apply, keyboard/touch, viewport resize/remeasure, Undo/Reset, archive, all pages/art, strict no document overflow and 404/no page errors at 320/390/768/1280 and both motion preferences. Hosted results only after actual workflows.
