@@ -65,6 +65,24 @@ flowchart LR
 - Eight actual browser journeys 320/390/768/1280 × both motion settings; real computed column count/gap/fill and break-inside, actual positive section rectangles and geometry, independent nearest ideal start enumeration, exact actual occupancy receipts, draft/Apply/Undo/Reset and archive, native keyboard/touch, viewport resizing and remeasurement, strict document overflow and 404/no page errors.
 - Pinned Pages deployment only after model and browser tests; independent CodeQL full JavaScript extraction.
 
+
+### Verified deployment receipt · 29 December 2026
+
+[Source revision 05f9d12](https://github.com/brajesh31-dev/column-flow-proof-press/commit/05f9d124cea40ca90600f61d3161442f8d8eced3) passed two Node model tests and all eight native Chromium journeys in the [Pages workflow](https://github.com/brajesh31-dev/column-flow-proof-press/actions/runs/52630239144); [CodeQL](https://github.com/brajesh31-dev/column-flow-proof-press/actions/runs/52630238884) extracted all four tracked JavaScript files and two workflow files and uploaded both analysis results. Four security alert lists showed zero open findings at review, not a guarantee against all defects. Independent published-model testing covered 9,009 width/count/gap settings and 315,315 positive-fragment position cases, with 63,063 aggregate assertions against explicit nearest-start enumeration and occupancy accounting.
+
+In a separate deployed-browser session, actual flow width was 1,188.96875 CSS pixels and the original eight sections remained the same through every state. These observed positive section rectangles matched each visible occupancy receipt:
+
+| Applied proof | Native break-inside | Fragment count | Per-column counts |
+|---|---|---:|---|
+| 2 / 16 px / allow | auto | 8 | 4, 4 |
+| 4 / 24 px / allow | auto | 11 | 3, 3, 3, 2 |
+| 4 / 24 px / keep | avoid | 8 | 2, 2, 2, 2 |
+| Archived Held preset 3 / 16 px / keep | avoid | 8 | 3, 2, 3 |
+
+Draft changes did not change the actual applied columns until Apply; Undo restored the prior native break preference and 11 fragments, and Reset restored the opening proof. In that session the CSS used native balance, zero outside-column fragments and no document horizontal overflow or page errors were observed. This table is measured browser behavior, not a promise of fixed fragmentation across devices, typefaces or engines.
+
+[Live flow bench](https://brajesh31-dev.github.io/column-flow-proof-press/bench.html).
+
 ## Provenance and scope
 
 Original code, editorial text and vector art. W3C CSS Multi-column Layout Level 1 is conceptual technical reference. The official Framer The Redline Journal listing inspired broad typographic editorial hierarchy only, no copied source, layout, wording or assets. No real client, publication, manufacturing, physical print or engineering claims. No data input other than bounded local controls, no uploads, analytics, storage, account or external network submission. Native balancing varies between browsers. See [NOTICE](NOTICE.md), [SECURITY](SECURITY.md), [CONTRIBUTING](CONTRIBUTING.md).
