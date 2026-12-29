@@ -1,0 +1,3 @@
+# Geometry and native fragmentation
+
+Native CSS column count 2/3/4, gap8/16/24px; column-fill:balance. Ideal width=(W−gap*(count−1))/count, pitch=width+gap. Actual section rectangles from getClientRects are measured relative to container left. Positive rectangles assigned by nearest ideal column start round(left/pitch); out-of-range indexes reported separately, not silently clamped. Count fragments, occupancy and occupied columns. Independent oracle generates explicit measured mock geometry for 1,809 configurations, zero and outside fragments, sparse results. It is not a browser layout simulator; actual wrapping and fragmentation are only measured live. Keep preference uses break-inside:avoid, not an ironclad guarantee.
